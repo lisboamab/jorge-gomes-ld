@@ -1,13 +1,12 @@
 /* Team Jorge Gomes – script.js */
 
-/* --- Nav: adiciona classe .scrolled ao rolar --- */
+/* --- Nav: muda para fundo verde ao rolar --- */
 const nav = document.getElementById('nav');
 window.addEventListener('scroll', () => {
   nav.classList.toggle('scrolled', window.scrollY > 60);
 }, { passive: true });
 
-/* --- Fade-in das seções ao entrar na viewport --- */
-const fadeEls = document.querySelectorAll('.fade-in');
+/* --- Fade-in ao entrar na viewport --- */
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
@@ -15,10 +14,10 @@ const observer = new IntersectionObserver((entries) => {
       observer.unobserve(entry.target);
     }
   });
-}, { threshold: 0.12 });
+}, { threshold: 0.1 });
 
-fadeEls.forEach(el => observer.observe(el));
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-/* --- Atualiza ano no footer --- */
+/* --- Ano no footer --- */
 const yearEl = document.getElementById('year');
 if (yearEl) yearEl.textContent = new Date().getFullYear();

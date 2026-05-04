@@ -4,384 +4,400 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- SEO básico -->
   <title>Team Jorge Gomes · Beach Tennis Fortaleza</title>
   <meta name="description" content="Team Jorge Gomes – Beach Tennis desde 2020. Aulas em Fortaleza nas arenas Bravo e Kronus. Jogue com identidade." />
   <meta name="keywords" content="beach tennis, fortaleza, aulas, jorge gomes, bravo arena, kronus arena" />
   <meta name="author" content="Team Jorge Gomes" />
 
-  <!-- Open Graph -->
   <meta property="og:title" content="Team Jorge Gomes · Beach Tennis Fortaleza" />
   <meta property="og:description" content="Beach Tennis desde 2020. Aulas em Fortaleza. Jogue com identidade." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="assets/logo-jorge-gomes.png" />
 
-  <!-- Fontes -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&family=Pacifico&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,300;0,400;0,600;0,700;1,300&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-  <!-- ============================
+  <!-- ═══════════════════════════
        NAV
-       ============================ -->
+       ═══════════════════════════ -->
   <header id="nav" class="nav" role="banner">
     <div class="container nav__inner">
+
       <a href="#top" class="nav__brand" aria-label="Team Jorge Gomes – início">
         <img src="assets/logo-jorge-gomes.png" alt="Logo Team Jorge Gomes" class="nav__logo" />
-        <div class="nav__text">
-          <p class="nav__title">TEAM JORGE GOMES</p>
-          <p class="nav__sub">Beach Tennis · Desde 2020</p>
+        <div class="nav__words">
+          <span class="nav__name">Team Jorge Gomes</span>
+          <span class="nav__tagline">Beach Tennis · Desde 2020</span>
         </div>
       </a>
-      <a
-        href="https://wa.me/5585997218847?text=Ol%C3%A1%20Jorge%2C%20quero%20agendar%20uma%20aula%20de%20beach%20tennis"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="btn btn-primary"
-        aria-label="Falar com Jorge no WhatsApp"
-      >
-        <!-- whatsapp icon -->
-        <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
-          <path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.549 4.107 1.51 5.842L.057 23.25a.75.75 0 0 0 .918.899l5.51-1.442A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.75 9.75 0 0 1-4.932-1.337l-.354-.21-3.67.961.979-3.578-.23-.368A9.75 9.75 0 0 1 2.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75z"/>
-        </svg>
+
+      <a href="https://www.instagram.com/teamjorgegomes/" target="_blank" rel="noopener noreferrer"
+         class="nav__insta" aria-label="Instagram do Team Jorge Gomes">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      </a>
+      <a href="https://wa.me/5585997218847?text=Ol%C3%A1%20Jorge%2C%20quero%20agendar%20uma%20aula%20de%20beach%20tennis"
+         target="_blank" rel="noopener noreferrer"
+         class="btn btn-yellow"
+         aria-label="Chamar Jorge no WhatsApp">
+        <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.549 4.107 1.51 5.842L.057 23.25a.75.75 0 0 0 .918.899l5.51-1.442A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.75 9.75 0 0 1-4.932-1.337l-.354-.21-3.67.961.979-3.578-.23-.368A9.75 9.75 0 0 1 2.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75z"/></svg>
         WhatsApp
       </a>
+
     </div>
   </header>
 
   <main>
 
-    <!-- ============================
+    <!-- ═══════════════════════════
          HERO
-         ============================ -->
-    <section id="top" class="hero" aria-label="Seção principal">
-      <div class="hero__orbit hero__orbit--1" aria-hidden="true"></div>
-      <div class="hero__orbit hero__orbit--2" aria-hidden="true"></div>
+         ═══════════════════════════ -->
+    <section id="top" class="hero" aria-label="Team Jorge Gomes">
 
-      <div class="container">
-        <div class="hero__grid">
-
-          <!-- Texto -->
-          <div class="hero__content">
-            <span class="hero__badge">
-              <span class="hero__badge-dot" aria-hidden="true"></span>
-              Fortaleza · CE
-            </span>
-            <h1 class="hero__title">
-              TEAM
-              <span>Jorge Gomes</span>
-            </h1>
-            <p class="hero__sub">
-              Beach Tennis desde <strong>2020</strong>. Mais que um time, uma identidade dentro das quadras.
-            </p>
-            <div class="hero__cta">
-              <a
-                href="https://wa.me/5585997218847?text=Ol%C3%A1%20Jorge%2C%20quero%20agendar%20uma%20aula%20de%20beach%20tennis"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-primary btn-lg"
-              >
-                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
-                  <path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.549 4.107 1.51 5.842L.057 23.25a.75.75 0 0 0 .918.899l5.51-1.442A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.75 9.75 0 0 1-4.932-1.337l-.354-.21-3.67.961.979-3.578-.23-.368A9.75 9.75 0 0 1 2.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75z"/>
-                </svg>
-                Falar com Jorge no WhatsApp
-              </a>
-              <a href="#aulas" class="btn btn-outline btn-lg">Ver aulas e arenas</a>
-            </div>
-            <p class="hero__note">Entre para o time ou agende sua aula.</p>
-          </div>
-
-          <!-- Imagem hero -->
-          <div class="hero__img-wrap">
-            <div class="hero__img-glow" aria-hidden="true"></div>
-            <img
-              src="assets/jersey-yellow.jpeg"
-              alt="Camisa oficial amarela do Team Jorge Gomes"
-              class="hero__jersey"
-              loading="eager"
-            />
-            <img
-              src="assets/logo-jorge-gomes.png"
-              alt=""
-              aria-hidden="true"
-              class="hero__logo-badge"
-            />
-          </div>
-
+      <!-- Coluna de texto -->
+      <div class="hero__text">
+        <div class="hero__eyebrow">
+          <span class="hero__dot" aria-hidden="true"></span>
+          <span class="hero__loc">Fortaleza · CE</span>
         </div>
+
+        <h1 class="hero__title">
+          <span class="hero__title--team">Team</span>
+          <span class="hero__title--name">Jorge<br />Gomes</span>
+        </h1>
+
+        <p class="hero__sub">
+          Beach Tennis desde <strong>2020</strong>.<br />
+          Mais que um time — uma identidade dentro das quadras.
+        </p>
+
+        <div class="hero__actions">
+          <a href="https://wa.me/5585997218847?text=Ol%C3%A1%20Jorge%2C%20quero%20agendar%20uma%20aula%20de%20beach%20tennis"
+             target="_blank" rel="noopener noreferrer"
+             class="btn btn-yellow">
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.549 4.107 1.51 5.842L.057 23.25a.75.75 0 0 0 .918.899l5.51-1.442A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.75 9.75 0 0 1-4.932-1.337l-.354-.21-3.67.961.979-3.578-.23-.368A9.75 9.75 0 0 1 2.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75z"/></svg>
+            Entrar para o time
+          </a>
+          <a href="#aulas" class="btn btn-ghost-light">Ver aulas</a>
+        </div>
+
+        <p class="hero__hint">Aulas para todos os níveis</p>
       </div>
+
+      <!-- Logo mark -->
+      <div class="hero__visual">
+        <img src="assets/logo-jorge-gomes.png" alt="Logo Team Jorge Gomes" class="hero__logo-img" loading="eager" />
+      </div>
+
     </section>
 
-    <!-- ============================
-         IDENTIDADE / VERSÍCULO
-         ============================ -->
+    <!-- ═══════════════════════════
+         IDENTIDADE
+         ═══════════════════════════ -->
     <section class="identity" aria-label="A identidade do time">
-      <div class="container">
-        <p class="t-label identity__label">— A identidade —</p>
-        <h2 class="identity__title fade-in">
-          Mais que um time,<br />uma identidade dentro das quadras.
+      <div class="identity__inner">
+        <p class="label reveal">— A identidade —</p>
+        <h2 class="display identity__heading reveal">
+          Mais que um time,<br />uma identidade<br />dentro das quadras.
         </h2>
-        <div class="identity__verse-wrap fade-in">
+        <div class="identity__rule reveal" aria-hidden="true"></div>
+        <div class="identity__verse-wrap reveal">
           <p class="identity__verse">
-            "E o véu do templo se rasgou em dois, de alto a baixo."
+            "E o véu do templo se rasgou<br />em dois, de alto a baixo."
           </p>
           <p class="identity__ref">— Marcos 15:38</p>
         </div>
       </div>
     </section>
 
-    <!-- ============================
-         CAMISAS
-         ============================ -->
+    <!-- ═══════════════════════════
+         CAMISAS — editorial
+         ═══════════════════════════ -->
     <section class="jerseys" aria-label="Uniformes oficiais">
-      <div class="container">
-        <div class="section-header fade-in">
-          <div>
-            <p class="t-label">— Uniformes oficiais —</p>
-            <h2 class="section-title">As Camisas do Team</h2>
-          </div>
-          <p class="section-header__desc">
-            Performance, estética e identidade. Os uniformes que vestem o time dentro e fora das quadras.
-          </p>
-        </div>
 
-        <div class="jerseys__grid">
-
-          <!-- Camisa Amarela -->
-          <article class="jersey-card jersey-card--yellow fade-in">
-            <div class="jersey-card__img-wrap">
-              <img
-                src="assets/jersey-yellow.jpeg"
-                alt="Camisa oficial amarela – Edição Brasil"
-                class="jersey-card__img"
-                loading="lazy"
-              />
-            </div>
-            <div class="jersey-card__body">
-              <div class="jersey-card__header">
-                <h3 class="jersey-card__name">Camisa Amarela</h3>
-                <span class="jersey-card__tag">Edição Brasil</span>
-              </div>
-              <p class="jersey-card__desc">A clássica do time. Amarelo vibrante com gráfico verde inspirado no logo.</p>
-            </div>
-          </article>
-
-          <!-- Camisa Branca -->
-          <article class="jersey-card fade-in">
-            <div class="jersey-card__img-wrap">
-              <img
-                src="assets/jersey-white.png"
-                alt="Camisa oficial branca – Performance"
-                class="jersey-card__img"
-                loading="lazy"
-              />
-            </div>
-            <div class="jersey-card__body">
-              <div class="jersey-card__header">
-                <h3 class="jersey-card__name">Camisa Branca</h3>
-                <span class="jersey-card__tag">Performance</span>
-              </div>
-              <p class="jersey-card__desc">Versão clean para quem joga com leveza. Tecido respirável e corte esportivo.</p>
-            </div>
-          </article>
-
-        </div>
+      <div class="jerseys__header reveal">
+        <p class="label">— Uniformes oficiais —</p>
+        <h2 class="display jerseys__title">As Camisas<br />do Team</h2>
       </div>
+
+      <!-- Camisa Amarela -->
+      <article class="jersey-panel reveal">
+        <div class="jersey-panel__img">
+          <img src="assets/jersey-yellow.jpeg" alt="Camisa oficial amarela – Edição Brasil" loading="lazy" />
+        </div>
+        <div class="jersey-panel__text">
+          <p class="jersey-panel__tag">Edição Brasil</p>
+          <h3 class="display jersey-panel__name">Camisa<br />Amarela</h3>
+          <p class="jersey-panel__desc">
+            A clássica do time. Amarelo vibrante com gráfico verde inspirado no logo.
+            Performance e identidade em campo.
+          </p>
+          <a href="https://wa.me/5585997218847?text=Ol%C3%A1%20Jorge%2C%20quero%20agendar%20uma%20aula%20de%20beach%20tennis"
+             target="_blank" rel="noopener noreferrer"
+             class="jersey-panel__link">
+            Agendar aula
+          </a>
+        </div>
+      </article>
+
+      <!-- Camisa Branca -->
+      <article class="jersey-panel jersey-panel--flip reveal">
+        <div class="jersey-panel__img">
+          <img src="assets/jersey-white.png" alt="Camisa oficial branca – Performance" loading="lazy" />
+        </div>
+        <div class="jersey-panel__text">
+          <p class="jersey-panel__tag">Performance</p>
+          <h3 class="display jersey-panel__name">Camisa<br />Branca</h3>
+          <p class="jersey-panel__desc">
+            Versão clean para quem joga com leveza.
+            Tecido respirável, corte esportivo e identidade em cada detalhe.
+          </p>
+          <a href="https://wa.me/5585997218847?text=Ol%C3%A1%20Jorge%2C%20quero%20agendar%20uma%20aula%20de%20beach%20tennis"
+             target="_blank" rel="noopener noreferrer"
+             class="jersey-panel__link">
+            Agendar aula
+          </a>
+        </div>
+      </article>
+
     </section>
 
-    <!-- ============================
-         PROFESSOR
-         ============================ -->
+    <!-- ═══════════════════════════
+         PROFESSOR — split screen
+         ═══════════════════════════ -->
     <section class="professor" aria-label="O professor Jorge Gomes">
+
+      <!-- Foto -->
+      <div class="professor__img-col reveal">
+        <img src="assets/jorge-portrait.png" alt="Retrato do professor Jorge Gomes" loading="lazy" />
+      </div>
+
+      <!-- Texto -->
+      <div class="professor__text-col">
+        <p class="label professor__label reveal">— O professor —</p>
+        <h2 class="display professor__name reveal">Jorge<br />Gomes</h2>
+        <p class="professor__bio reveal">
+          Professor e referência no beach tennis, formando atletas
+          e apaixonados pelo esporte. Treinos com método, comunidade e identidade.
+        </p>
+        <p class="professor__quote reveal">"Jogue com identidade."</p>
+        <div class="professor__cta reveal">
+          <a href="https://wa.me/5585997218847?text=Ol%C3%A1%20Jorge%2C%20quero%20agendar%20uma%20aula%20de%20beach%20tennis"
+             target="_blank" rel="noopener noreferrer"
+             class="btn btn-yellow">
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.549 4.107 1.51 5.842L.057 23.25a.75.75 0 0 0 .918.899l5.51-1.442A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.75 9.75 0 0 1-4.932-1.337l-.354-.21-3.67.961.979-3.578-.23-.368A9.75 9.75 0 0 1 2.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75z"/></svg>
+            Treinar com o Jorge
+          </a>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ═══════════════════════════
+         ATLETAS
+         ═══════════════════════════ -->
+    <section class="athletes" aria-label="Atletas do time">
       <div class="container">
-        <div class="professor__grid">
 
-          <!-- Foto -->
-          <div class="professor__img-wrap fade-in">
-            <div class="professor__img-bg" aria-hidden="true"></div>
-            <img
-              src="assets/jorge-portrait.png"
-              alt="Retrato ilustrado do professor Jorge Gomes"
-              class="professor__img"
-              loading="lazy"
-            />
-          </div>
+        <div class="athletes__header reveal">
+          <p class="label">— O Time —</p>
+          <h2 class="display athletes__title">Atletas</h2>
+        </div>
 
-          <!-- Texto -->
-          <div class="fade-in">
-            <p class="t-label professor__label">— O professor —</p>
-            <h2 class="professor__name">JORGE<br />GOMES</h2>
-            <p class="professor__bio">
-              Professor e referência no beach tennis, formando atletas e apaixonados pelo esporte.
-              Treinos com método, comunidade e identidade.
-            </p>
-            <p class="professor__quote">"Jogue com identidade."</p>
-            <div class="professor__cta">
-              <a
-                href="https://wa.me/5585997218847?text=Ol%C3%A1%20Jorge%2C%20quero%20agendar%20uma%20aula%20de%20beach%20tennis"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-yellow btn-lg"
-              >
-                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
-                  <path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.549 4.107 1.51 5.842L.057 23.25a.75.75 0 0 0 .918.899l5.51-1.442A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.75 9.75 0 0 1-4.932-1.337l-.354-.21-3.67.961.979-3.578-.23-.368A9.75 9.75 0 0 1 2.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75z"/>
-                </svg>
-                Treinar com o Jorge
+        <div class="athletes__grid">
+
+          <article class="athlete-card reveal">
+            <div class="athlete-card__img">
+              <img src="assets/jonas.png" alt="Jonas Gomes – atleta do Team Jorge Gomes" loading="lazy" />
+            </div>
+            <div class="athlete-card__info">
+              <div class="athlete-card__meta">
+                <p class="athlete-card__sport">Beach Tennis</p>
+                <span class="athlete-card__cat">Cat. B</span>
+              </div>
+              <h3 class="display athlete-card__name">Jonas<br />Gomes</h3>
+              <p class="athlete-card__team">Team Jorge Gomes</p>
+              <a href="https://www.instagram.com/jonas.gomespp/" target="_blank" rel="noopener noreferrer" class="athlete-card__insta">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                @jonas.gomespp
               </a>
             </div>
-          </div>
+          </article>
+
+          <article class="athlete-card reveal">
+            <div class="athlete-card__img">
+              <img src="assets/alysson.png" alt="Alysson Uchoa – atleta do Team Jorge Gomes" loading="lazy" />
+            </div>
+            <div class="athlete-card__info">
+              <div class="athlete-card__meta">
+                <p class="athlete-card__sport">Beach Tennis</p>
+                <span class="athlete-card__cat">Cat. B</span>
+              </div>
+              <h3 class="display athlete-card__name">Alysson<br />Uchoa</h3>
+              <p class="athlete-card__team">Team Jorge Gomes</p>
+              <a href="https://www.instagram.com/alysson.u/" target="_blank" rel="noopener noreferrer" class="athlete-card__insta">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                @alysson.u
+              </a>
+            </div>
+          </article>
+
+          <article class="athlete-card reveal">
+            <div class="athlete-card__img">
+              <img src="assets/victor.png" alt="Victor – atleta do Team Jorge Gomes" loading="lazy" />
+            </div>
+            <div class="athlete-card__info">
+              <div class="athlete-card__meta">
+                <p class="athlete-card__sport">Beach Tennis</p>
+                <span class="athlete-card__cat">Cat. C</span>
+              </div>
+              <h3 class="display athlete-card__name">Victor</h3>
+              <p class="athlete-card__team">Team Jorge Gomes</p>
+              <a href="https://www.instagram.com/victormunizbt/" target="_blank" rel="noopener noreferrer" class="athlete-card__insta">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                @victormunizbt
+              </a>
+            </div>
+          </article>
+
+          <article class="athlete-card reveal">
+            <div class="athlete-card__img">
+              <img src="assets/bruna.png" alt="Bruna Markes – atleta do Team Jorge Gomes" loading="lazy" />
+            </div>
+            <div class="athlete-card__info">
+              <div class="athlete-card__meta">
+                <p class="athlete-card__sport">Beach Tennis</p>
+                <span class="athlete-card__cat">Cat. D</span>
+              </div>
+              <h3 class="display athlete-card__name">Bruna<br />Markes</h3>
+              <p class="athlete-card__team">Team Jorge Gomes</p>
+              <a href="https://www.instagram.com/brunamarkes/" target="_blank" rel="noopener noreferrer" class="athlete-card__insta">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                @brunamarkes
+              </a>
+            </div>
+          </article>
 
         </div>
       </div>
     </section>
 
-    <!-- ============================
+    <!-- ═══════════════════════════
          AULAS / ARENAS
-         ============================ -->
+         ═══════════════════════════ -->
     <section id="aulas" class="arenas" aria-label="Aulas e arenas">
       <div class="container">
-        <div class="arenas__intro fade-in">
-          <p class="t-label">— Aulas semanais —</p>
-          <h2 class="section-title">Onde a gente joga</h2>
-          <p>Duas arenas em Fortaleza, quatro dias por semana, das 17h às 21h.</p>
+
+        <div class="arenas__header reveal">
+          <span class="label">— Aulas semanais —</span>
+          <h2 class="display arenas__title">Onde a gente joga</h2>
+          <p class="arenas__sub">Duas arenas em Fortaleza · Quatro dias por semana · 17h às 21h</p>
         </div>
 
-        <div class="arenas__grid">
+        <div class="arenas__grid reveal">
 
-          <!-- Bravo Arena -->
-          <article class="arena-card fade-in">
-            <div class="arena-card__top">
-              <div>
-                <p class="arena-card__label">Arena</p>
-                <h3 class="arena-card__name">Bravo Arena</h3>
-              </div>
-              <div class="arena-card__schedule">
-                <p class="arena-card__days">Segunda<br />&amp; Quarta</p>
-                <p class="arena-card__hours">17h às 21h</p>
-              </div>
+          <!-- Nomes -->
+          <div class="arena-row">
+            <div class="arena-cell">
+              <p class="label arena-name-label">Arena</p>
+              <h3 class="display arena-name">Bravo Arena</h3>
             </div>
-            <div class="arena-card__details">
-              <div class="arena-row">
-                <!-- map pin icon -->
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
-                </svg>
-                <span>R. Gastão Justa, 360 — Jardim Cearense, Fortaleza/CE, 60762-060</span>
+            <div class="arena-cell">
+              <p class="label arena-name-label">Arena</p>
+              <h3 class="display arena-name">Kronus Arena</h3>
+            </div>
+          </div>
+
+          <!-- Dias e horários -->
+          <div class="arena-row">
+            <div class="arena-cell">
+              <p class="display arena-days">Segunda &amp; Quarta</p>
+              <p class="arena-hours">17h — 21h</p>
+            </div>
+            <div class="arena-cell">
+              <p class="display arena-days">Terça &amp; Quinta</p>
+              <p class="arena-hours">17h — 21h</p>
+            </div>
+          </div>
+
+          <!-- Detalhes -->
+          <div class="arena-row">
+            <div class="arena-cell">
+              <div class="arena-detail">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>R. Gastão Justa, 360 — Jardim Cearense, Fortaleza/CE</span>
               </div>
-              <div class="arena-row arena-row--metas">
-                <span class="arena-meta">
-                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                  1h03 a pé
-                </span>
-                <span class="arena-meta">
-                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
-                  20 min de carro
-                </span>
-              </div>
-              <div class="arena-row">
+              <div class="arena-detail">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.5 2 2 0 0 1 3.59 1.32h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l.94-.94a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
                 <a href="tel:85991976658">(85) 99197-6658</a>
               </div>
-              <div class="arena-row">
+              <div class="arena-detail">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
                 <a href="https://www.instagram.com/bravo.arena/" target="_blank" rel="noopener noreferrer">@bravo.arena</a>
               </div>
             </div>
-          </article>
-
-          <!-- Kronus Arena -->
-          <article class="arena-card fade-in">
-            <div class="arena-card__top">
-              <div>
-                <p class="arena-card__label">Arena</p>
-                <h3 class="arena-card__name">Kronus Arena</h3>
+            <div class="arena-cell">
+              <div class="arena-detail">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>R. Ricardo Castro Macedo, 1680 — Eng. Luciano Cavalcante, Fortaleza/CE</span>
               </div>
-              <div class="arena-card__schedule">
-                <p class="arena-card__days">Terça<br />&amp; Quinta</p>
-                <p class="arena-card__hours">17h às 21h</p>
-              </div>
-            </div>
-            <div class="arena-card__details">
-              <div class="arena-row">
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
-                </svg>
-                <span>R. Ricardo Castro Macedo, 1680 — Eng. Luciano Cavalcante, Fortaleza/CE, 60813-680</span>
-              </div>
-              <div class="arena-row arena-row--metas">
-                <span class="arena-meta">
-                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                  51 min a pé
-                </span>
-                <span class="arena-meta">
-                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
-                  16 min de carro
-                </span>
-              </div>
-              <div class="arena-row">
+              <div class="arena-detail">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.5 2 2 0 0 1 3.59 1.32h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l.94-.94a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
                 <a href="tel:85981980687">(85) 98198-0687</a>
               </div>
-              <div class="arena-row">
+              <div class="arena-detail">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
                 <a href="https://www.instagram.com/kronusarena/" target="_blank" rel="noopener noreferrer">@kronusarena</a>
               </div>
             </div>
-          </article>
+          </div>
 
         </div>
       </div>
     </section>
 
-    <!-- ============================
+    <!-- ═══════════════════════════
          CTA FINAL
-         ============================ -->
-    <section class="cta-section" aria-label="Agende sua aula">
-      <div class="cta-orbit cta-orbit--1" aria-hidden="true"></div>
-      <div class="cta-orbit cta-orbit--2" aria-hidden="true"></div>
+         ═══════════════════════════ -->
+    <section class="cta" aria-label="Agende sua aula">
       <div class="container">
-        <p class="t-label cta-section__label">— Próximo passo —</p>
-        <h2 class="cta-section__title fade-in">
-          Quer evoluir no <span>beach tennis?</span>
+        <p class="label cta__eyebrow reveal">— Próximo passo —</p>
+        <h2 class="display cta__heading reveal">
+          Faça parte<br /><span>do time</span>
         </h2>
-        <p class="cta-section__sub fade-in">Fale diretamente com o Jorge e agende sua aula.</p>
-        <div class="cta-section__btn fade-in">
-          <a
-            href="https://wa.me/5585997218847?text=Ol%C3%A1%20Jorge%2C%20quero%20agendar%20uma%20aula%20de%20beach%20tennis"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn-yellow btn-lg"
-          >
-            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
-              <path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.549 4.107 1.51 5.842L.057 23.25a.75.75 0 0 0 .918.899l5.51-1.442A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.75 9.75 0 0 1-4.932-1.337l-.354-.21-3.67.961.979-3.578-.23-.368A9.75 9.75 0 0 1 2.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75z"/>
-            </svg>
+        <p class="cta__sub reveal">Fale com o Jorge e agende sua primeira aula.</p>
+        <div class="cta__btn reveal">
+          <a href="https://wa.me/5585997218847?text=Ol%C3%A1%20Jorge%2C%20quero%20agendar%20uma%20aula%20de%20beach%20tennis"
+             target="_blank" rel="noopener noreferrer"
+             class="btn btn-yellow">
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.549 4.107 1.51 5.842L.057 23.25a.75.75 0 0 0 .918.899l5.51-1.442A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.75 9.75 0 0 1-4.932-1.337l-.354-.21-3.67.961.979-3.578-.23-.368A9.75 9.75 0 0 1 2.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75z"/></svg>
             Chamar no WhatsApp
           </a>
         </div>
-        <p class="cta-section__note">Resposta rápida · Aulas para todos os níveis</p>
+        <p class="cta__note reveal">Resposta rápida · Aulas para todos os níveis</p>
       </div>
     </section>
 
   </main>
 
-  <!-- ============================
+  <!-- ═══════════════════════════
        FOOTER
-       ============================ -->
+       ═══════════════════════════ -->
   <footer class="footer" role="contentinfo">
     <div class="container footer__inner">
       <div class="footer__brand">
         <img src="assets/logo-jorge-gomes.png" alt="" aria-hidden="true" class="footer__logo" />
         <div>
-          <p class="footer__name">TEAM JORGE GOMES</p>
-          <p class="footer__sub-text">Beach Tennis · Desde 2020</p>
+          <p class="footer__name">Team Jorge Gomes</p>
+          <p class="footer__sub">Beach Tennis · Desde 2020</p>
+          <a href="https://www.instagram.com/teamjorgegomes/" target="_blank" rel="noopener noreferrer" class="footer__insta">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            @teamjorgegomes
+          </a>
         </div>
       </div>
       <p class="footer__copy">© <span id="year"></span> Team Jorge Gomes. Jogue com identidade.</p>
